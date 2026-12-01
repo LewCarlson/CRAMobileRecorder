@@ -8,4 +8,4 @@ Tap com.EasyRate.CRAMobileRecorder.apk
 
 Tap the 3 dots to the right of the selected file.
 
-Select Download from the list and follow the promps.
+Select Download from the list and follow the prompts.
