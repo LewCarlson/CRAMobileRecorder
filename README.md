@@ -11,3 +11,7 @@ Full file name shows.
 Tap the 3 dots to the right of code. 
 
 Select Download from the list and follow the prompts.
+
+File is not harmful, download anyway.
+
+Open File and install or update.
