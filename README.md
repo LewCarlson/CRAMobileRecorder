@@ -4,8 +4,8 @@ Here you will find the CRAMobileRecorder install packages for Android devices. I
 
 Tap View Code.
 
-Tap the level you want, generaly the latest, highest number (ends with .apk).
+Tap com.EasyRate.CRAMobileRecorder.apk
 
-Tap the 3 dots in the box that has the number of MB.
+Tap the 3 dots to the right of the selected file.
 
-Download should appear, click and follow the prompts.
+Select Download from the list and follow the promps.
