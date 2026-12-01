@@ -4,7 +4,7 @@ Here you will find the CRAMobileRecorder install packages for Android devices. I
 
 Tap View Code.
 
-Tap the level you want, generaly the latest, highest number (ends with APK).
+Tap the level you want, generaly the latest, highest number (ends with .apk).
 
 Tap the 3 dots in the box that has the number of MB.
 
