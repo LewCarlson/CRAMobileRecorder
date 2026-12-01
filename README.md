@@ -2,10 +2,12 @@
 
 Here you will find the CRAMobileRecorder install packages for Android devices. It may be possible to install a new level without doing an uninstall. But if you have problems uninstall the existing version of CRAMobileRecorder before the new install. Remember all CourseFiles will be lost if you uninstall. So save what you want before an uninstall. (Demo Files will reload after an uninstall.)
 
-Tap View Code.
+Tap "Code" if not selected.
 
-Tap com.EasyRate.CRAMobileRecorder.apk
+Tap com.EasyRate.CRAMobileRecorder.apk (above README, may not be able to see the full line.)
 
-Tap the 3 dots to the right of the selected file.
+Full file name shows.
+
+Tap the 3 dots to the right of code. 
 
 Select Download from the list and follow the prompts.
